@@ -50,7 +50,7 @@ jobs:
         with:
           filename: .github/version-issue.md
           search_existing: open
-          update_existing: true
+          update_existing: false
       - name: New PBS Version
         uses: JasonEtco/create-an-issue@v2
         if: ${{ env.NEW_PBS_VERSION != '' }}
@@ -61,4 +61,4 @@ jobs:
         with:
           filename: .github/version-issue.md
           search_existing: open
-          update_existing: true
+          update_existing: false
