@@ -12,7 +12,7 @@ You'll need to manually do the following:
 
 1. Download the latest version of the installer `.iso` and place it in the root directory of this repo.
     
-    - [Proxmox VE ISO Installer](https://www.proxmox.com/en/downloads/proxmox-virtual-environment) (currently 9.2-1) 
+    - [Proxmox VE ISO Installer](https://www.proxmox.com/en/downloads/proxmox-virtual-environment) (currently 9.3-1) 
     - [Proxmox Backup Server ISO Installer](https://www.proxmox.com/en/downloads/proxmox-backup-server) (currently 4.2-1) 
 
     Example using Proxmox VE, version 8.2-2
